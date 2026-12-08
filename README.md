@@ -22,6 +22,10 @@ npx expo start
 
 Escanea el código QR con la cámara (iPhone) o con Expo Go (Android). El teléfono y la computadora deben estar en la misma red Wi‑Fi; si no, usa `npx expo start --tunnel`.
 
+### En simuladores en la nube (iOS y Android)
+
+Un agente puede instalar la app en simuladores de Expo en la nube, recorrer los flujos principales y dejar capturas y un veredicto. Requiere un plan pago de Expo. Ver [docs/QA-EN-LA-NUBE.md](docs/QA-EN-LA-NUBE.md).
+
 ## Comandos útiles
 
 ```bash
