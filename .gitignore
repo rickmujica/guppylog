@@ -41,3 +41,9 @@ example
 # generated native folders
 /ios
 /android
+
+# Expo Simulators (tiene un token de sesión: nunca commitear)
+.env.eas-simulator
+
+# Evidencias de QA en la nube (capturas, videos, veredictos)
+agent-output/
